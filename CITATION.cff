@@ -1,0 +1,47 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper in preferred-citation."
+title: "KMT2D_Organoids: analysis code for KMT2D-deficiency in immature neural progenitors"
+abstract: "Analysis code accompanying Golden et al. 2025 on KMT2D-deficiency and lineage progression in iPSC-derived immature neural progenitors. Sequencing data: GEO GSE302350."
+type: software
+license: MIT
+repository-code: "https://github.com/CReM-BU/KMT2D_Organoids"
+url: "https://crem.bu.edu/"
+keywords:
+  - single-cell
+  - neural-progenitor
+  - kmt2d
+  - epigenetics
+  - ipsc
+  - reproducible-research
+authors:
+  - family-names: "Golden"
+    given-names: "C. S."
+    affiliation: "Center for Regenerative Medicine, Boston University"
+  - family-names: "Serrano"
+    given-names: "M. A."
+    affiliation: "Center for Regenerative Medicine, Boston University"
+
+preferred-citation:
+  type: article
+  title: "KMT2D-deficiency destabilizes lineage progression in immature neural progenitors"
+  journal: "Epigenetics Reports"
+  year: 2025
+  volume: "3"
+  issue: "1"
+  start: "2599802"
+  doi: "10.1080/28361512.2025.2599802"
+  authors:
+    - family-names: "Golden"
+      given-names: "C. S."
+    - family-names: "Bawa"
+      given-names: "P."
+    - family-names: "Wang"
+      given-names: "F."
+    - family-names: "De Leon"
+      given-names: "S. S. P."
+    - family-names: "Bodamer"
+      given-names: "O."
+    - family-names: "Yost"
+      given-names: "H. J."
+    - family-names: "Serrano"
+      given-names: "M. A."
